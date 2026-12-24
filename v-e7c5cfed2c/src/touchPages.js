@@ -122,7 +122,7 @@ html.touch #score-ui.roomy .help { bottom: calc(var(--sb) + 180px); }
 
 
 #upright { position: fixed; inset: 0; z-index: 20; display: none; flex-direction: column; align-items: center; justify-content: flex-end; text-align: center; padding: 24px 24px calc(env(safe-area-inset-bottom) + 22px); color: #eef2f3; touch-action: manipulation;
-  background: linear-gradient(rgba(3,4,7,.34), rgba(3,4,7,.30) 30%, rgba(3,4,7,.90) 66%), #030407 url(./v-7270824486/assets/street.jpg) 34% 50% / cover; font: 500 16px/1.5 "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Helvetica Neue", sans-serif; }
+  background: linear-gradient(rgba(3,4,7,.34), rgba(3,4,7,.30) 30%, rgba(3,4,7,.90) 66%), #030407 url(./v-e7c5cfed2c/assets/street.jpg) 34% 50% / cover; font: 500 16px/1.5 "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Helvetica Neue", sans-serif; }
 #upright.on { display: flex; }
 #upright .t { position: absolute; left: 0; right: 0; top: calc(env(safe-area-inset-top) + 34px); font: 300 34px/1.2 "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; text-shadow: 0 2px 12px #000; }
 #upright .t small { display: block; margin-top: 8px; font: 500 12px/1 "Avenir Next", "Helvetica Neue", sans-serif; letter-spacing: .3em; color: #c9d1d5; }
