@@ -1,0 +1,1 @@
+const r={ground:!0,city:!0,render:!0,fx:!0,kato:!1,gun:!1,boss:!1,hud:!0},t=new URLSearchParams(location.search).get("parts"),s={...r};if(t==="none")for(const e in s)s[e]=!1;else if(t==="all")for(const e in s)s[e]=!0;else if(t)for(const e of t.split(",").filter(o=>Object.hasOwn(r,o.replace(/^[-+]/,""))))e[0]==="-"?s[e.slice(1)]=!1:s[e.replace("+","")]=!0;export{s as PARTS};

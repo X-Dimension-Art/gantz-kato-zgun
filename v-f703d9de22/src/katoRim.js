@@ -1,0 +1,4 @@
+import"three";const o={k:.155,power:3.2,col:[.55,.8,1],up:.45};function s(n,m){const r={value:0},i=new Set;return n.root.traverse(t=>{const e=t.isMesh&&t.material;if(!e||Array.isArray(e)||i.has(e)||!e.isMeshStandardMaterial||!/^m_(?!head)/.test(e.name))return;i.add(e);const u=e.onBeforeCompile,c=e.customProgramCacheKey.call(e);e.onBeforeCompile=function(a,l){u.call(this,a,l),a.uniforms.uRim=r,a.fragmentShader=`uniform float uRim;
+`+a.fragmentShader.replace("#include <opaque_fragment>",`{ float e = 1.0 - saturate( dot( normal, normalize( vViewPosition ) ) ); vec3 upV = ( viewMatrix * vec4( 0.0, 1.0, 0.0, 0.0 ) ).xyz;
+        outgoingLight += vec3( ${o.col.map(d=>d.toFixed(2)).join(", ")} ) * uRim * pow( e, ${o.power.toFixed(1)} ) * ( 1.0 - ${o.up.toFixed(2)} + ${o.up.toFixed(2)} * dot( normal, upV ) ); }
+#include <opaque_fragment>`)},e.customProgramCacheKey=()=>c+"|rim",e.needsUpdate=!0}),m.on("mode",t=>{r.value=t.to==="fight"?o.k:0}),r}export{s as katoRim};

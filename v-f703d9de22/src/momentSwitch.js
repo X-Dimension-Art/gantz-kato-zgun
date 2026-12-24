@@ -1,0 +1,1 @@
+const t={timer:!0,wake:!0,letters:!0,loser:!0,limbs:!0},r=new URLSearchParams(globalThis.location?location.search:"").get("moments");if(r==="none")for(const e in t)t[e]=!1;else if(r)for(const e of r.split(",").filter(o=>Object.hasOwn(t,o.replace(/^[-+]/,""))))t[e.replace("-","")]=e[0]!=="-";export{t as MOMENT};
