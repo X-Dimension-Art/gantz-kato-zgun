@@ -1,0 +1,1 @@
+const s={photo:!0,score:!0,support:!0,rapid:!0,suit:!0,hints:!0,collapse:!0,leap:!0,heave:!0,moments:!0,street:!0},t={...s},r=new URLSearchParams(location.search).get("features");if(r==="none")for(const e in t)t[e]=!1;else if(r)for(const e of r.split(",").filter(o=>Object.hasOwn(s,o.replace(/^[-+]/,""))))t[e.replace("-","")]=e[0]!=="-";export{t as FEATURES};

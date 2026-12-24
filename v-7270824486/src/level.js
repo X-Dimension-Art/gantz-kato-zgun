@@ -1,0 +1,1 @@
+const r={easy:{hurt:.56,hits:1.45,pace:1.3,warn:1.2},normal:{hurt:1,hits:1,pace:1,warn:1},hard:{hurt:1.45,hits:.88,pace:.65,warn:.88}};function a(e){Object.defineProperty(e,"level",{get:()=>r[e.opt.level]||r.normal,enumerable:!1})}export{r as LEVELS,a as makeLevel};
