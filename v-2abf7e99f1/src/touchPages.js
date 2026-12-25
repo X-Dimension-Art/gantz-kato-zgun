@@ -21,7 +21,7 @@ html.touch #click-to-play .foot { left: calc(var(--sl) + 14px); right: auto; bot
 html.touch #click-to-play .note, html.touch #click-to-play .foot { pointer-events: none; }      
 html.touch #click-to-play.p-start .note:empty { display: none; }
 html.touch #click-to-play.p-start .foot { left: auto; right: calc(100% + 4px); width: max-content; }      
-html.touch #click-to-play .fan { font-size: max(12px, calc(11px * var(--k))); white-space: normal; max-width: calc(100 * var(--W) - min(440px * var(--k), 61 * var(--W)) - var(--sl) - var(--sr) - 28px); line-height: 1.35; text-wrap: balance; text-align: left; }
+html.touch #click-to-play .fan { font-size: max(12px, calc(11px * var(--k))); white-space: normal; max-width: calc(100 * var(--W) - min(440px * var(--k), 61 * var(--W)) - var(--sl) - var(--sr) - 28px); line-height: 1.35; text-wrap: balance; word-break: keep-all; text-align: left; }
 
 
 html.touch #click-to-play.p-start .col, html.touch #click-to-play.p-pause .col { left: auto; right: calc(var(--sr) + 12px); width: calc(min(440px * var(--k), 61 * var(--W))); }
@@ -59,7 +59,16 @@ html.touch #click-to-play.p-options .row.do::before, html.touch #click-to-play.p
 html.touch #click-to-play.p-options .list { grid-template-columns: 1fr 1fr; column-gap: calc(14px * var(--k)); }
 html.touch #click-to-play.p-options .list > * { grid-column: auto; }
 html.touch #click-to-play.p-options .row .name { width: calc(100px * var(--k)); line-height: 1.2; white-space: normal; font-size: max(13px, calc(14px * var(--k))); }
+html.touch #click-to-play.p-options .row.r-back .name { width: auto; }
 html.touch #click-to-play.p-options .val b { font-size: max(13px, calc(14px * var(--k))); }
+
+html.touch.low #click-to-play.p-options h1 { top: calc(var(--st) + 4px); }
+html.touch.low #click-to-play.p-options h1 .head { font-size: 17px; }
+html.touch.low #click-to-play.p-options .list { top: calc(var(--st) + 26px); }
+html.touch.low #click-to-play.p-options .row:not(.do) { height: 44px; }
+html.touch.low #click-to-play.p-options .row:nth-child(even of .row:not(.do)) { top: 26px; }
+html.touch.low #click-to-play.p-options .row.do.r-back { top: -22px; }
+html.touch.low #click-to-play.p-options .note { display: none; }
 
 html.touch #click-to-play .row { color: #c4ccd0; }
 html.touch #click-to-play .row.on, html.touch #click-to-play .val b.is { color: #fff; }
@@ -101,6 +110,7 @@ html.touch #score-ui i, html.touch #score-ui [data-do=level] i, html.touch #scor
 html.touch #score-ui i canvas { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; }
 html.touch #score-ui small, html.touch #score-ui [data-do=level] small { font-size: 12px; line-height: 1.15; letter-spacing: 0; white-space: normal; }
 html.touch #score-ui small:empty { display: none; }
+html.touch #score-ui .card { padding-left: 1px; padding-right: 1px; }      
 html.touch #score-ui [data-do=again] { min-height: 64px; border-color: #dcfff2; }
 html.touch #score-ui [data-do=again] i { height: 28px; }
 html.touch #score-ui .card-box { position: static; display: flex; width: 100%; }
@@ -108,7 +118,7 @@ html.touch #score-ui .card-box[hidden] { visibility: hidden; }
 html.touch #score-ui .card { min-height: 68px; border-color: #fff; background: rgba(30,70,56,.9); box-shadow: 0 0 16px rgba(190,255,224,.35); }
 html.touch #score-ui .card i { height: 28px; }
 html.touch #score-ui .why { display: none; }
-html.touch #score-ui .help { position: absolute; right: calc(var(--sr) + 6px); bottom: calc(var(--sb) + 136px); width: var(--col); white-space: normal; word-break: keep-all; overflow-wrap: anywhere; text-align: center; font-size: 12px; line-height: 1.3; }
+html.touch #score-ui .help { position: absolute; bottom: calc(var(--sb) + 142px); right: calc(var(--sr) + 2px); width: calc(max(var(--col) + 8px, 86px)); white-space: normal; word-break: keep-all; overflow-wrap: normal; text-align: center; font-size: 12px; line-height: 1.3; }
 
 html.touch #score-ui.roomy button, html.touch #score-ui.roomy [data-do=level] { min-height: 64px; }
 html.touch #score-ui.roomy small, html.touch #score-ui.roomy [data-do=level] small { font-size: 14px; }
@@ -122,7 +132,7 @@ html.touch #score-ui.roomy .help { bottom: calc(var(--sb) + 180px); }
 
 
 #upright { position: fixed; inset: 0; z-index: 20; display: none; flex-direction: column; align-items: center; justify-content: flex-end; text-align: center; padding: 24px 24px calc(env(safe-area-inset-bottom) + 22px); color: #eef2f3; touch-action: manipulation;
-  background: linear-gradient(rgba(3,4,7,.34), rgba(3,4,7,.30) 30%, rgba(3,4,7,.90) 66%), #030407 url(./v-e7c5cfed2c/assets/street.jpg) 34% 50% / cover; font: 500 16px/1.5 "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Helvetica Neue", sans-serif; }
+  background: linear-gradient(rgba(3,4,7,.34), rgba(3,4,7,.30) 30%, rgba(3,4,7,.90) 66%), #030407 url(./v-2abf7e99f1/assets/street.jpg) 34% 50% / cover; font: 500 16px/1.5 "Hiragino Sans", "Yu Gothic", "Noto Sans JP", "Helvetica Neue", sans-serif; }
 #upright.on { display: flex; }
 #upright .t { position: absolute; left: 0; right: 0; top: calc(env(safe-area-inset-top) + 34px); font: 300 34px/1.2 "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; text-shadow: 0 2px 12px #000; }
 #upright .t small { display: block; margin-top: 8px; font: 500 12px/1 "Avenir Next", "Helvetica Neue", sans-serif; letter-spacing: .3em; color: #c9d1d5; }
@@ -139,7 +149,7 @@ html.touch #score-ui.roomy .help { bottom: calc(var(--sb) + 180px); }
 #upright .fan { font-size: 12px; color: #9aa3a9; margin-top: 8px; }
 
 #tcorner { position: absolute; right: calc(var(--sr) + 8px); top: calc(var(--st) + 4px); z-index: 5; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; color: #cfd6da; }
-html.touch body:has(#click-to-play:is(.p-options, .p-controls)) #tcorner { flex-direction: row; right: calc(var(--sr) + 128px); }      
+html.touch body:has(#click-to-play:is(.p-options, .p-controls)) #tcorner { flex-direction: row; right: calc(var(--sr) + 14px + max(112px, 126px * var(--k))); }      
 #tcorner button { min-width: 48px; height: 48px; display: none; align-items: center; justify-content: center; gap: 6px; font: 500 12px/1 "Hiragino Sans", "Helvetica Neue", sans-serif; padding: 0 8px; }
 #tcorner button.on { display: flex; }
 #tcorner svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
